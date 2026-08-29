@@ -1,0 +1,108 @@
+
+.dark {
+  --corsite:rgb(0, 0, 0);
+  --cortexto: #DBD6D6;
+  --bordas: #ffffff;
+  --btn: #ffffff;
+  --btntext: #000000;
+}
+.light {
+  --corsite:rgb(58, 73, 207);
+  --cortexto: #020202;
+  --bordas: #000000;
+  --btn: #070707;
+  --btntext: #ffffff;
+}
+body {
+  font-family: arial;
+  background: var(--corsite);
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--bordas);
+  
+}
+head {
+  background-color: var(--corsite);
+  padding: 20px;
+  color: var(--cortexto);
+  text-align: center;
+}
+/* Css da class do content-box */
+
+.content-box {
+  width: 200px;
+  padding: 10px;
+  border: 2px solid var(--bordas);
+  background-color: aqua;
+  box-sizing: content-box;
+  border-radius: 10px;
+}
+.content-box img {
+  width: 100%;
+  border-radius: 10px;
+}
+footer {
+  background-color: var(--corsite);
+  padding: 20px;
+  color: var(--cortexto);
+  text-align: center;
+  border: 1px solid var(--bordas);
+  border-radius: 10%;
+}
+#btnlight {
+  background: var(--btn);
+  color: var(--btntext);
+}
+#btndark {
+  background: var(--btn);
+  color: var(--btntext);
+}
+#btnlight, #btndark {
+  padding: 5px;
+  border-radius: 5px;
+  font-family: Haettenschweiler;
+}
+#btnlight:hover{
+  background:  rgb(10, 18, 90);
+} 
+#btndark:hover {
+  background:  rgb(10, 18, 90);
+}
+@keyframes colorbox {
+  0% {
+    /* transform: rotate(0deg); */
+    background-color: rgb(55, 71, 214);
+  }
+  50% {
+    /* transform: rotate(180deg); */
+    background-color: rgb(31,44,161);
+  }
+  100% {
+    /* transform: rotate(360deg); */
+    background-color: rgb(10, 18, 90);
+  }
+  50% {
+    background-color: rgb(31,44,161);
+  }
+  0% {
+    background-color: rgb(55, 71, 214);
+  }
+  
+}
+.animate {
+  animation: colorbox 10s infinite;
+  /* animation: colorbox 10s 1; */
+}
+h1 {
+  color: var(--cortexto);
+}
